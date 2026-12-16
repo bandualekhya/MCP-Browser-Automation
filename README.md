@@ -106,23 +106,23 @@ TODO: Write the exact assertion you changed for the failure test.
 
 **First run: 3/3 passed**
 
-![First run](screenshots/ai-first-run.png)
+![First run](ai-first-run.png)
 
 **Repeat run (`--repeat-each=5`): 15/15 passed, 0 flaky**
 
-![Repeat run](screenshots/ai-repeat-15-pass.png)
+![Repeat run](ai-repeat-15-pass.png)
 
 **Deliberately broken assertion: the login test fails**
 
-![Assertion failure](screenshots/ai-assertion-fail.png)
+![Assertion failure](ai-assertion-fail.png)
 
 **After fixing the assertion: 3/3 passed**
 
-![Fixed run](screenshots/ai-fixed-pass.png)
+![Fixed run](ai-fixed-pass.png)
 
 **Trace Viewer in the HTML report**
 
-![Trace](screenshots/ai-trace.png)
+![Trace](ai-trace.png)
 
 ## Issues I faced and how I fixed them
 
